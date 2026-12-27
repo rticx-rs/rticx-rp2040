@@ -671,7 +671,7 @@ dependencies = [
 
 [[package]]
 name = "rticx-rp2040"
-version = "0.2.1"
+version = "0.2.2"
 dependencies = [
  "cortex-m",
  "rp2040-hal",
@@ -700,7 +700,7 @@ dependencies = [
 
 [[package]]
 name = "rticx-rp2040-macro"
-version = "0.2.1"
+version = "0.2.2"
 dependencies = [
  "proc-macro2",
  "quote",
