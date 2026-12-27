@@ -3,3 +3,14 @@
 # publish when the release PR is merged.
 release_always = false
 repo_url = "https://github.com/rticx-rs/rticx-rp2040"
+
+# `swtasks` and `async` are mutually exclusive
+# cargo-semver-checks' default heuristic enables all features at
+# once, so check each valid feature set explicitly instead.
+[[package]]
+name = "rticx-rp2040"
+semver_check_features = [["autoassign"], ["swtasks"], ["async"]]
+
+[[package]]
+name = "rticx-rp2040-macro"
+semver_check_features = [["autoassign"], ["swtasks"], ["async"]]
